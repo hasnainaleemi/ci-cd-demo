@@ -15,6 +15,6 @@ jobs:
       - name: My first step
         run: |
           echo "This is my first job"
-          echo "save this into file" >> myfile.txt
+          uname -a
         
     
